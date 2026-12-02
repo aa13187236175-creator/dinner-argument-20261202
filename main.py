@@ -3,7 +3,8 @@
 
 Entry for make.fun's "The Dinner Table Argument Line" bounty: a
 single sentence stating an unpopular food opinion sharp enough to
-start an argument over dinner.
+start an argument over dinner — the kind of line a guest would
+actually blurt out mid-meal.
 """
 
 import os
